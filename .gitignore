@@ -1,0 +1,8 @@
+build/
+sdkconfig.old
+*.zip
+
+.vscode/ipch/
+.cache/
+dependencies.lock
+managed_components/
