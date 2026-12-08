@@ -1,0 +1,18 @@
+# Build ESP-IDF (es regenera amb idf.py build)
+build/
+
+# Components descarregats pel Component Manager (es regeneren a partir de
+# main/idf_component.yml + dependencies.lock)
+managed_components/
+
+# Còpies de seguretat que genera menuconfig
+sdkconfig.old
+
+# Còpies de seguretat antigues del projecte (substituïdes per l'historial git)
+*.zip
+
+# Python
+__pycache__/
+
+# Models 3D de referència (de moment no es publiquen)
+enclosure/

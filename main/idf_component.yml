@@ -1,0 +1,6 @@
+## IDF Component Manager Manifest File
+dependencies:
+  idf:
+    version: '>=6.0'
+  # Driver PHY LAN8720 (a ESP-IDF v6 s'ha mogut al Component Registry)
+  espressif/lan87xx: '^1.1.0'

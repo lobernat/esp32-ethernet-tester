@@ -1,0 +1,16 @@
+# Ethernet EMAC intern ESP32
+CONFIG_ETH_USE_ESP32_EMAC=y
+# ESP-IDF v6: el driver LAN87xx ja no és a l'IDF; ve del component
+# espressif/lan87xx (main/idf_component.yml) i no necessita cap opció Kconfig.
+
+# L2TAP - imprescindible per capturar raw frames LLDP
+CONFIG_ESP_NETIF_L2_TAP=y
+
+# Stack mida
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192
+
+# SPI DMA
+CONFIG_SPI_MASTER_IN_IRAM=y
+
+# Logs
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y

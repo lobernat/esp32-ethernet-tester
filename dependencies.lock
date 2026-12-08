@@ -1,0 +1,25 @@
+dependencies:
+  espressif/lan87xx:
+    component_hash: 085305ca93c456f6731f38459f56b585c41c8c752a09a11f3cb55ea1a27c71e9
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=6.0'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    targets:
+    - esp32
+    - esp32p4
+    - esp32s31
+    version: 1.1.0
+  idf:
+    source:
+      type: idf
+    version: 6.1.1
+direct_dependencies:
+- espressif/lan87xx
+- idf
+manifest_hash: b5021227bd5df602c520558e6d122e0aaa707d01541a5327acc4938fabc399c7
+target: esp32
+version: 3.0.0
