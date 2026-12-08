@@ -16,3 +16,6 @@ __pycache__/
 
 # Models 3D de referència (de moment no es publiquen)
 enclosure/
+
+# Binaris per a les Releases de GitHub (no es versionen)
+firmware/

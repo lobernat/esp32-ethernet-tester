@@ -150,7 +150,12 @@ En DHCP, el dispositiu s'identifica amb el nom `lldp-monitor`.
 
 ## Compilació i programació
 
-Cal **ESP-IDF v6.0 o superior** (provat amb **v6.1.1**). A Windows es pot
+> **Sense compilar:** a les [Releases](https://github.com/lobernat/esp32-ethernet-tester/releases/latest)
+> hi ha el firmware compilat (`esp32-ethernet-tester-merged.bin`), que es pot
+> gravar a l'adreça `0x0` des del navegador o amb `esptool`. Les instruccions
+> són a la mateixa pàgina.
+
+Per compilar-lo, cal **ESP-IDF v6.0 o superior** (provat amb **v6.1.1**). A Windows es pot
 instal·lar amb l'ESP-IDF Installation Manager:
 
 ```bash
